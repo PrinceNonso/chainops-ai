@@ -1,0 +1,20 @@
+
+body {
+  width: 360px;
+  font-family: Arial, sans-serif;
+  margin: 8px;
+  color: #111;
+  background: #f7fafc;
+}
+.container h2 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+textarea { width: 100%; box-sizing: border-box; padding: 8px; border-radius: 6px; border: 1px solid #ddd; }
+.row { margin-top: 8px; display: flex; gap: 8px; }
+button { padding: 8px 10px; border-radius: 6px; border: none; cursor: pointer; background: #2563eb; color: #fff; }
+button:disabled { background: #9ca3af; cursor: not-allowed; }
+.card { margin-top: 12px; padding: 10px; border-radius: 8px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.06); }
+.hidden { display: none; }
+.logs { max-height: 160px; overflow: auto; background: #0f172a; color: #d1fae5; padding: 8px; border-radius: 6px; font-size: 12px; }
+#metrics { margin-top: 6px; font-size: 13px; }

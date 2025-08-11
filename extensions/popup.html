@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>ChainOps Demo</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>ChainOps AI (Demo)</h2>
+
+    <!-- Intent input -->
+    <label for="intent">Describe what you want to do:</label>
+    <textarea 
+      id="intent" 
+      placeholder="e.g. Send $2 USDC to 0xabc123... or Deploy Polygon RPC node" 
+      rows="4"
+    ></textarea>
+
+    <!-- Action buttons -->
+    <div class="row">
+      <button id="analyzeBtn">Analyze Intent</button>
+      <button id="deployBtn" disabled>Deploy</button>
+    </div>
+
+    <!-- Analysis result card -->
+    <div id="analysisCard" class="card hidden">
+      <h3>Analysis Result</h3>
+      <p id="analysisSummary">—</p>
+      <p>
+        <strong>Estimated Fee:</strong> 
+        <span id="feeEstimate">—</span>
+      </p>
+    </div>
+
+    <!-- Deployment / Transaction status -->
+    <div id="statusPanel" class="card hidden">
+      <h3>Status</h3>
+      <div id="deploymentStatus">—</div>
+      <pre id="logs" class="logs"></pre>
+      <div id="metrics"></div>
+    </div>
+  </div>
+
+  <!-- Popup logic -->
+  <script src="popup.js"></script>
+</body>
+</html>
